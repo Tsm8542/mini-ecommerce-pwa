@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mini Shop PWA</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1>🛒 Mini Shop</h1>
+    <p>Your simple offline e-commerce PWA</p>
+  </header>
+
+  <!-- Product Section -->
+  <main class="container">
+
+    <div class="product-card">
+  <h2>T-Shirt</h2>
+  <p class="price">₹499</p>
+  <p class="desc">Comfortable cotton t-shirt for daily wear</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <h2>Sneakers</h2>
+  <p class="price">₹1499</p>
+  <p class="desc">Lightweight running sneakers</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <h2>Smart Watch</h2>
+  <p class="price">₹1999</p>
+  <p class="desc">Fitness tracking smart watch</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <h2>Backpack</h2>
+  <p class="price">₹799</p>
+  <p class="desc">Durable travel backpack with multiple compartments</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <h2>Headphones</h2>
+  <p class="price">₹1299</p>
+  <p class="desc">Wireless over-ear headphones with deep bass</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product-card">
+  <h2>Cap</h2>
+  <p class="price">₹299</p>
+  <p class="desc">Stylish cotton cap for daily use</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+  </main>
+
+  <!-- Cart -->
+  <footer class="cart">
+    🧺 Cart Items: <span id="cart-count">0</span>
+  </footer>
+
+  <!-- Script -->
+  <script src="app.js"></script>
+
+</body>
+</html>
